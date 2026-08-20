@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+measure/data/*.jsonl
+!measure/results/
+measure/data/*.parquet
+node_modules/
+dist/
+.DS_Store
